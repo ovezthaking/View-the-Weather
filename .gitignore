@@ -1,0 +1,10 @@
+# Pliki zawierające klucze API
+config.js
+.env
+
+# Node modules (jeśli kiedykolwiek dodasz)
+node_modules/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
